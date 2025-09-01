@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SunCredit - Fast Online Loans | Get Your Loan Today</title>
+    <meta name="description" content="Get approved for a personal loan in minutes. Fast, secure, and transparent lending with competitive rates.">
+    
+    <!-- Segment Analytics -->
+    <script>
+        !function(){var analytics=window.analytics=window.analytics||[];if(!analytics.initialize)if(analytics.invoked)window.console&&console.error&&console.error("Segment snippet included twice.");else{analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","once","off","on","addSourceMiddleware","addIntegrationMiddleware","setAnonymousId","addDestinationMiddleware"];analytics.factory=function(e){return function(){var t=Array.prototype.slice.call(arguments);t.unshift(e);analytics.push(t);return analytics}};for(var e=0;e<analytics.methods.length;e++){var key=analytics.methods[e];analytics[key]=analytics.factory(key)}analytics.load=function(key,e){var t=document.createElement("script");t.type="text/javascript";t.async=!0;t.src="https://cdn.segment.com/analytics.js/v1/" + key + "/analytics.min.js";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(t,n);analytics._loadOptions=e};analytics._writeKey="gFd1rJmZw3w3jYQ1KYCeIO8A0J9cgrVO";;analytics.SNIPPET_VERSION="4.15.3";
+        analytics.load("gFd1rJmZw3w3jYQ1KYCeIO8A0J9cgrVO");
+        analytics.page();
+        }}();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .hero-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-sun text-blue-600 text-2xl mr-2"></i>
+                    <span class="text-xl font-bold text-gray-900">SunCredit</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#how-it-works" class="text-gray-700 hover:text-blue-600 transition">How It Works</a>
+                    <a href="#rates" class="text-gray-700 hover:text-blue-600 transition">Rates</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600 transition">Login</a>
+                    <a href="apply.html" id="nav-apply-btn" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Apply Now</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#how-it-works" class="block text-gray-700 hover:text-blue-600 py-2">How It Works</a>
+                <a href="#rates" class="block text-gray-700 hover:text-blue-600 py-2">Rates</a>
+                <a href="#about" class="block text-gray-700 hover:text-blue-600 py-2">About</a>
+                <a href="login.html" class="block text-gray-700 hover:text-blue-600 py-2">Login</a>
+                <a href="apply.html" class="block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition mt-2">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-20 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between">
+                <div class="lg:w-1/2 text-white mb-8 lg:mb-0">
+                    <h1 class="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Get Your Loan
+                        <span class="block text-yellow-300">In Minutes</span>
+                    </h1>
+                    <p class="text-xl mb-8 opacity-90">
+                        Fast, secure, and transparent personal loans from $1,000 to $50,000. 
+                        No hidden fees, competitive rates, and instant approval.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="apply.html" id="hero-apply-btn" class="bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-300 transition transform hover:scale-105">
+                            Apply Now - 2 Min Process
+                        </a>
+                        <button id="check-rates-btn" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-900 transition">
+                            Check Your Rate
+                        </button>
+                    </div>
+                    <div class="flex items-center mt-6 text-sm opacity-80">
+                        <i class="fas fa-shield-alt mr-2"></i>
+                        <span>Secure & Encrypted • No Impact on Credit Score</span>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 lg:pl-12">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md mx-auto">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Quick Loan Calculator</h3>
+                        <form id="loan-calculator" class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Loan Amount</label>
+                                <div class="relative">
+                                    <span class="absolute left-3 top-3 text-gray-500">$</span>
+                                    <input type="number" id="loan-amount" min="1000" max="50000" value="10000" 
+                                           class="w-full pl-8 pr-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                </div>
+                                <input type="range" id="amount-slider" min="1000" max="50000" value="10000" 
+                                       class="w-full mt-2 accent-blue-600">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Loan Term</label>
+                                <select id="loan-term" class="w-full px-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                                    <option value="12">12 months</option>
+                                    <option value="24" selected>24 months</option>
+                                    <option value="36">36 months</option>
+                                    <option value="48">48 months</option>
+                                    <option value="60">60 months</option>
+                                </select>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="text-sm text-gray-600">Estimated Monthly Payment</span>
+                                    <span id="monthly-payment" class="text-2xl font-bold text-blue-600">$458</span>
+                                </div>
+                                <div class="flex justify-between items-center text-sm text-gray-600">
+                                    <span>APR from 5.99%</span>
+                                    <span id="total-interest">Total Interest: $1,000</span>
+                                </div>
+                            </div>
+                            <button type="button" id="calculator-apply-btn" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                                Apply for This Loan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose SunCredit?</h2>
+                <p class="text-lg text-gray-600">Fast, transparent, and designed with you in mind</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-clock text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Fast Approval</h3>
+                    <p class="text-gray-600">Get approved in minutes with our streamlined application process. No waiting for days.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Secure & Safe</h3>
+                    <p class="text-gray-600">Bank-level security with 256-bit encryption. Your data is protected at all times.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-percentage text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Competitive Rates</h3>
+                    <p class="text-gray-600">Starting from 5.99% APR with no hidden fees. What you see is what you get.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">How It Works</h2>
+                <p class="text-lg text-gray-600">Three simple steps to get your loan</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg p-8 shadow-lg text-center">
+                    <div class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">1</div>
+                    <h3 class="text-xl font-semibold mb-3">Apply Online</h3>
+                    <p class="text-gray-600 mb-4">Fill out our quick 2-minute application with basic information.</p>
+                    <i class="fas fa-laptop text-blue-600 text-3xl"></i>
+                </div>
+                <div class="bg-white rounded-lg p-8 shadow-lg text-center">
+                    <div class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">2</div>
+                    <h3 class="text-xl font-semibold mb-3">Get Approved</h3>
+                    <p class="text-gray-600 mb-4">Receive instant approval and review your loan terms.</p>
+                    <i class="fas fa-check-circle text-blue-600 text-3xl"></i>
+                </div>
+                <div class="bg-white rounded-lg p-8 shadow-lg text-center">
+                    <div class="bg-blue-600 text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">3</div>
+                    <h3 class="text-xl font-semibold mb-3">Receive Funds</h3>
+                    <p class="text-gray-600 mb-4">Money deposited directly into your bank account within 24 hours.</p>
+                    <i class="fas fa-university text-blue-600 text-3xl"></i>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <a href="apply.html" id="how-it-works-apply-btn" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition">
+                    Start Your Application
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rates Section -->
+    <section id="rates" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Transparent Pricing</h2>
+                <p class="text-lg text-gray-600">No hidden fees, no surprises</p>
+            </div>
+            <div class="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
+                <div class="grid md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <div class="text-3xl font-bold mb-2">5.99%</div>
+                        <div class="text-blue-100">Starting APR</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">$0</div>
+                        <div class="text-blue-100">Origination Fee</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">$0</div>
+                        <div class="text-blue-100">Prepayment Penalty</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">24hrs</div>
+                        <div class="text-blue-100">Fund Transfer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">What Our Customers Say</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Super fast approval and the money was in my account the next day. Great experience!"</p>
+                    <div class="flex items-center">
+                        <div class="bg-blue-500 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold mr-3">S</div>
+                        <div>
+                            <div class="font-semibold">Sarah Johnson</div>
+                            <div class="text-sm text-gray-500">Teacher</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Transparent pricing and no hidden fees. Exactly what they promised."</p>
+                    <div class="flex items-center">
+                        <div class="bg-green-500 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold mr-3">M</div>
+                        <div>
+                            <div class="font-semibold">Mike Chen</div>
+                            <div class="text-sm text-gray-500">Small Business Owner</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"The application process was so simple and customer service was excellent."</p>
+                    <div class="flex items-center">
+                        <div class="bg-purple-500 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold mr-3">L</div>
+                        <div>
+                            <div class="font-semibold">Lisa Rodriguez</div>
+                            <div class="text-sm text-gray-500">Nurse</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-sun text-blue-400 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold">SunCredit</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Fast, secure, and transparent personal loans for your financial needs.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Products</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Personal Loans</a></li>
+                        <li><a href="#" class="hover:text-white">Debt Consolidation</a></li>
+                        <li><a href="#" class="hover:text-white">Home Improvement</a></li>
+                        <li><a href="#" class="hover:text-white">Auto Refinancing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Press</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                        <li><a href="login.html" class="hover:text-white">Account Login</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 SunCredit. All rights reserved. | Equal Housing Lender</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

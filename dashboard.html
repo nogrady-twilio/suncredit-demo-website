@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SunCredit</title>
+    <meta name="description" content="Manage your SunCredit account and loans from your personal dashboard.">
+    
+    <!-- Segment Analytics -->
+    <script>
+        !function(){var analytics=window.analytics=window.analytics||[];if(!analytics.initialize)if(analytics.invoked)window.console&&console.error&&console.error("Segment snippet included twice.");else{analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","once","off","on","addSourceMiddleware","addIntegrationMiddleware","setAnonymousId","addDestinationMiddleware"];analytics.factory=function(e){return function(){var t=Array.prototype.slice.call(arguments);t.unshift(e);analytics.push(t);return analytics}};for(var e=0;e<analytics.methods.length;e++){var key=analytics.methods[e];analytics[key]=analytics.factory(key)}analytics.load=function(key,e){var t=document.createElement("script");t.type="text/javascript";t.async=!0;t.src="https://cdn.segment.com/analytics.js/v1/" + key + "/analytics.min.js";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(t,n);analytics._loadOptions=e};analytics._writeKey="gFd1rJmZw3w3jYQ1KYCeIO8A0J9cgrVO";;analytics.SNIPPET_VERSION="4.15.3";
+        analytics.load("gFd1rJmZw3w3jYQ1KYCeIO8A0J9cgrVO");
+        analytics.page();
+        }}();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="flex items-center">
+                        <i class="fas fa-sun text-blue-600 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold text-gray-900">SunCredit</span>
+                    </a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="text-sm text-gray-600">Welcome back, John!</div>
+                    <button id="logout-btn" class="text-blue-600 hover:text-blue-700">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Welcome Section -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-gray-900 mb-2">Account Dashboard</h1>
+            <p class="text-gray-600">Manage your loans and account settings</p>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="grid md:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white rounded-lg shadow p-6">
+                <div class="flex items-center">
+                    <div class="bg-blue-100 p-3 rounded-full">
+                        <i class="fas fa-dollar-sign text-blue-600"></i>
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-sm text-gray-600">Current Balance</div>
+                        <div class="text-xl font-bold">$8,450</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow p-6">
+                <div class="flex items-center">
+                    <div class="bg-green-100 p-3 rounded-full">
+                        <i class="fas fa-calendar text-green-600"></i>
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-sm text-gray-600">Next Payment</div>
+                        <div class="text-xl font-bold">Dec 15</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow p-6">
+                <div class="flex items-center">
+                    <div class="bg-purple-100 p-3 rounded-full">
+                        <i class="fas fa-percentage text-purple-600"></i>
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-sm text-gray-600">Interest Rate</div>
+                        <div class="text-xl font-bold">5.99%</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow p-6">
+                <div class="flex items-center">
+                    <div class="bg-orange-100 p-3 rounded-full">
+                        <i class="fas fa-chart-line text-orange-600"></i>
+                    </div>
+                    <div class="ml-4">
+                        <div class="text-sm text-gray-600">Credit Score</div>
+                        <div class="text-xl font-bold">745</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Dashboard Content -->
+        <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Left Column -->
+            <div class="lg:col-span-2 space-y-6">
+                <!-- Active Loans -->
+                <div class="bg-white rounded-lg shadow">
+                    <div class="p-6 border-b">
+                        <h2 class="text-xl font-semibold">Active Loans</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="border rounded-lg p-4 mb-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <div>
+                                    <h3 class="font-semibold">Personal Loan #PL001234</h3>
+                                    <p class="text-sm text-gray-600">Debt Consolidation</p>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">Active</span>
+                            </div>
+                            <div class="grid md:grid-cols-4 gap-4 mt-4 text-sm">
+                                <div>
+                                    <span class="text-gray-600">Original Amount:</span>
+                                    <div class="font-semibold">$10,000</div>
+                                </div>
+                                <div>
+                                    <span class="text-gray-600">Remaining:</span>
+                                    <div class="font-semibold">$8,450</div>
+                                </div>
+                                <div>
+                                    <span class="text-gray-600">Monthly Payment:</span>
+                                    <div class="font-semibold">$458</div>
+                                </div>
+                                <div>
+                                    <span class="text-gray-600">Term:</span>
+                                    <div class="font-semibold">24 months</div>
+                                </div>
+                            </div>
+                            <div class="mt-4">
+                                <div class="flex justify-between text-sm text-gray-600 mb-1">
+                                    <span>Progress</span>
+                                    <span>15.5% paid</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2">
+                                    <div class="bg-blue-600 h-2 rounded-full" style="width: 15.5%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button id="view-loan-details" class="text-blue-600 hover:text-blue-700 text-sm font-semibold">
+                            View Full Loan Details →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Payment History -->
+                <div class="bg-white rounded-lg shadow">
+                    <div class="p-6 border-b">
+                        <h2 class="text-xl font-semibold">Recent Payments</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                                <div>
+                                    <div class="font-semibold">$458.00</div>
+                                    <div class="text-sm text-gray-600">Nov 15, 2024</div>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">Paid</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                                <div>
+                                    <div class="font-semibold">$458.00</div>
+                                    <div class="text-sm text-gray-600">Oct 15, 2024</div>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">Paid</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                                <div>
+                                    <div class="font-semibold">$458.00</div>
+                                    <div class="text-sm text-gray-600">Sep 15, 2024</div>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs">Paid</span>
+                            </div>
+                        </div>
+                        <button id="view-payment-history" class="text-blue-600 hover:text-blue-700 text-sm font-semibold mt-4">
+                            View Full Payment History →
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="space-y-6">
+                <!-- Next Payment -->
+                <div class="bg-white rounded-lg shadow">
+                    <div class="p-6 border-b">
+                        <h2 class="text-xl font-semibold">Next Payment</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">$458.00</div>
+                            <div class="text-gray-600 mb-4">Due December 15, 2024</div>
+                            <button id="make-payment" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                                Make Payment
+                            </button>
+                            <button id="setup-autopay" class="w-full mt-2 border border-blue-600 text-blue-600 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
+                                Set Up AutoPay
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="bg-white rounded-lg shadow">
+                    <div class="p-6 border-b">
+                        <h2 class="text-xl font-semibold">Quick Actions</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="space-y-3">
+                            <button id="apply-new-loan" class="w-full flex items-center p-3 border rounded-lg hover:bg-gray-50 transition">
+                                <i class="fas fa-plus text-blue-600 mr-3"></i>
+                                <span>Apply for New Loan</span>
+                            </button>
+                            <button id="refer-friend" class="w-full flex items-center p-3 border rounded-lg hover:bg-gray-50 transition">
+                                <i class="fas fa-user-friends text-green-600 mr-3"></i>
+                                <span>Refer a Friend</span>
+                            </button>
+                            <button id="update-profile" class="w-full flex items-center p-3 border rounded-lg hover:bg-gray-50 transition">
+                                <i class="fas fa-user-edit text-purple-600 mr-3"></i>
+                                <span>Update Profile</span>
+                            </button>
+                            <button id="contact-support" class="w-full flex items-center p-3 border rounded-lg hover:bg-gray-50 transition">
+                                <i class="fas fa-headset text-orange-600 mr-3"></i>
+                                <span>Contact Support</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Account Status -->
+                <div class="bg-white rounded-lg shadow">
+                    <div class="p-6 border-b">
+                        <h2 class="text-xl font-semibold">Account Status</h2>
+                    </div>
+                    <div class="p-6">
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Account Standing:</span>
+                                <span class="text-green-600 font-semibold">Excellent</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Payment History:</span>
+                                <span class="text-green-600 font-semibold">100% On Time</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Account Since:</span>
+                                <span class="font-semibold">August 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <i class="fas fa-sun text-blue-400 text-2xl mr-2"></i>
+                <span class="text-xl font-bold">SunCredit</span>
+            </div>
+            <p class="text-gray-400">&copy; 2024 SunCredit. All rights reserved. | Equal Housing Lender</p>
+        </div>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
